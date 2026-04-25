@@ -41,3 +41,9 @@ out/
 
 ### macOS ###
 .DS_Store
+
+## 설정값 ##
+.env
+.env.*
+application-local.yml
+application-*.local.yml
