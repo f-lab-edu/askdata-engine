@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: askdata-engine
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY:}
+    google:
+      genai:
+        api-key: ${GENAI_API_KEY:}

@@ -18,6 +18,14 @@ repositories {
 	mavenCentral()
 }
 
+extra["springAiVersion"] = "1.1.4" // 제인 안정적인 버전
+
+dependencyManagement {
+	imports {
+		mavenBom("org.springframework.ai:spring-ai-bom:${property("springAiVersion")}")
+	}
+}
+
 dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-web")
 	implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
@@ -27,6 +35,8 @@ dependencies {
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+	implementation ("org.springframework.ai:spring-ai-starter-model-anthropic")
+	implementation ("org.springframework.ai:spring-ai-starter-model-google-genai")
 }
 
 kotlin {
@@ -35,6 +45,8 @@ kotlin {
 	}
 }
 
+
 tasks.withType<Test> {
 	useJUnitPlatform()
+	systemProperty("spring.profiles.active", "local")
 }
