@@ -47,3 +47,5 @@ out/
 .env.*
 application-local.yml
 application-*.local.yml
+application-local.yaml
+application-*.local.yaml
