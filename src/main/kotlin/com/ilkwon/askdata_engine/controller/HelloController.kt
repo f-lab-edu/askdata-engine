@@ -1,27 +1,32 @@
 package com.ilkwon.askdata_engine.controller
 
 import org.springframework.ai.chat.client.ChatClient
+import org.springframework.beans.factory.annotation.Qualifier
 import org.springframework.web.bind.annotation.GetMapping
+import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 
 
 @RestController
-class HelloController(chatClientBuilder : ChatClient.Builder ) {
-
-    private val chatClient : ChatClient  = chatClientBuilder.build();
-
-    /*
-    private final ChatClient chatClient; -> java 코드
-
-    final -> val
-    val 은 선언 시 즉시 초기화 또는 생성자에서 초기화 필수.
-    private val ChatClient chatClient; -> 오류
+class HelloController(
+    @Qualifier("googleGenAiChatClient") private val googleGenAiChatClient : ChatClient,
+    @Qualifier("anthropicChatClient") private val anthropicChatClient : ChatClient
+) {
 
 
-     */
-    @GetMapping("/ai")
-    fun generation(userInput : String) : String? {
-        return chatClient.prompt()
+    //private val chatClient : ChatClient  = chatClientBuilder.build()
+
+    @GetMapping("/anthropic")
+    fun anthropicCall(@RequestParam userInput : String) : String? {
+        return anthropicChatClient.prompt()
+            .user(userInput)
+            .call()
+            .content()
+    }
+
+    @GetMapping("/gemini")
+    fun geminiCall(@RequestParam userInput : String) : String? {
+        return googleGenAiChatClient.prompt()
             .user(userInput)
             .call()
             .content()
