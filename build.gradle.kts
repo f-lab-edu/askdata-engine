@@ -37,6 +37,7 @@ dependencies {
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 	implementation ("org.springframework.ai:spring-ai-starter-model-anthropic")
 	implementation ("org.springframework.ai:spring-ai-starter-model-google-genai")
+	implementation("org.springframework.boot:spring-boot-starter-jdbc")
 }
 
 kotlin {
