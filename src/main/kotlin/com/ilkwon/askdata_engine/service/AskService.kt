@@ -1,0 +1,56 @@
+package com.ilkwon.askdata_engine.service
+
+import org.springframework.ai.chat.client.ChatClient
+import org.springframework.beans.factory.annotation.Autowired
+import org.springframework.beans.factory.annotation.Qualifier
+import org.springframework.core.io.ClassPathResource
+import org.springframework.jdbc.core.JdbcTemplate
+import org.springframework.stereotype.Service
+
+@Service
+class AskService (
+    @Qualifier("anthropicChatClient") private val anthropicChatClient : ChatClient,
+    @Qualifier("googleGenAiChatClient") private val geminiClient: ChatClient,
+    private val jdbcTemplate : JdbcTemplate
+){
+    private val schema : String by lazy {
+        ClassPathResource("schema.sql").inputStream.bufferedReader().use {
+            it.readText()
+        }
+    }
+
+    private val prompt : String by lazy {
+        """
+            너는 sql 생성기야.
+            너가 생성할 sql은 select문이고, 다음 DDL을 보고 참고해서 
+            요청자가 원하는 데이터를 확보하기 위한 쿼리문을 작성해주면 돼.
+            
+            DDL : $schema
+            
+            -규칙
+            1. sql만 반환. 마크다운 코드 블럭(```) 금지
+            2. 설명 금지 
+            3. 순수한 sql 텍스트만
+            4. 세미클론까지는 허용
+            
+            결과 값은 다른 부가적인 주석, 설명, ```sql 등을 제외한 오직 쿼리문만 return해줘.
+        """.trimIndent()
+    }
+
+    private val resultSql : String = """
+        너는 데이터 분석가야.
+        사용자 질문과 SQL 조회 결과를 받아서
+        두 데이터를 토대로 분석하여 자연어로 설명해줘.
+    """.trimIndent()
+
+    fun ask(question: String) : String {
+        val sql : String ? = anthropicChatClient.prompt().system(prompt).user(question).call().content()
+
+        val result : List<Map<String,Any>> = jdbcTemplate.queryForList(sql ?: "")
+
+        val answer : String? = anthropicChatClient.prompt().system(resultSql)
+            .user("사용자 질문 : $question \n 응답 결과 : $result").call().content()
+
+        return answer ?: "실패"
+    }
+}
