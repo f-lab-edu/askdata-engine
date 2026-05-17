@@ -10,7 +10,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
   sql:
     init:
-      mode: always
+      mode: never
   ai:
     anthropic:
       api-key: ${ANTHROPIC_API_KEY:}
