@@ -1,4 +1,7 @@
 spring:
+  main:
+    banner-mode: off
+    allow-circular-references: true
   profiles:
     active: local
   application:
@@ -17,3 +20,14 @@ spring:
     google:
       genai:
         api-key: ${GENAI_API_KEY:}
+    mcp:
+      server:
+        enabled: true
+        name: askdata-engine
+        version: 1.0.0
+        type: SYNC
+        stdio: true
+
+logging:
+  file:
+    name: ./logs/askdata.log

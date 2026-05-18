@@ -1,6 +1,7 @@
 package com.ilkwon.askdata_engine.service
 
 import org.springframework.ai.chat.client.ChatClient
+import org.springframework.ai.tool.annotation.Tool
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.beans.factory.annotation.Qualifier
 import org.springframework.core.io.ClassPathResource
@@ -43,6 +44,7 @@ class AskService (
         두 데이터를 토대로 분석하여 자연어로 설명해줘.
     """.trimIndent()
 
+    @Tool(description = "의류 쇼핑몰 데이터를 자연어 질문으로 분석하고 결과를 자연어로 응답합니다. 매출, 상품, 주문, 고객 등 의류 쇼핑몰 데이터 분석 질문에 사용하세요")
     fun ask(question: String) : String {
         val sql : String ? = anthropicChatClient.prompt().system(prompt).user(question).call().content()
 
