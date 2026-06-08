@@ -1,5 +1,6 @@
 package com.ilkwon.askdata_engine.service
 
+import com.ilkwon.askdata_engine.mcp.McpServerStrategy
 import org.springframework.ai.chat.client.ChatClient
 import org.springframework.ai.tool.annotation.Tool
 import org.springframework.beans.factory.annotation.Autowired
@@ -7,13 +8,18 @@ import org.springframework.beans.factory.annotation.Qualifier
 import org.springframework.core.io.ClassPathResource
 import org.springframework.jdbc.core.JdbcTemplate
 import org.springframework.stereotype.Service
+import org.slf4j.LoggerFactory
 
 @Service
 class AskService (
     @Qualifier("anthropicChatClient") private val anthropicChatClient : ChatClient,
     @Qualifier("googleGenAiChatClient") private val geminiClient: ChatClient,
-    private val jdbcTemplate : JdbcTemplate
+    private val jdbcTemplate : JdbcTemplate,
+    private val mcpServerStrategy: McpServerStrategy
 ){
+
+    private val logger = LoggerFactory.getLogger(AskService::class.java)
+
     private val schema : String by lazy {
         ClassPathResource("schema.sql").inputStream.bufferedReader().use {
             it.readText()
@@ -46,6 +52,10 @@ class AskService (
 
     @Tool(description = "의류 쇼핑몰 데이터를 자연어 질문으로 분석하고 결과를 자연어로 응답합니다. 매출, 상품, 주문, 고객 등 의류 쇼핑몰 데이터 분석 질문에 사용하세요")
     fun ask(question: String) : String {
+        logger.info("현재 통신 방식: {} - {}",
+            mcpServerStrategy.getTransportType(),
+            mcpServerStrategy.describe())
+
         val sql : String ? = anthropicChatClient.prompt().system(prompt).user(question).call().content()
 
         val result : List<Map<String,Any>> = jdbcTemplate.queryForList(sql ?: "")
