@@ -39,6 +39,7 @@ dependencies {
 	implementation ("org.springframework.ai:spring-ai-starter-model-google-genai")
 	implementation("org.springframework.boot:spring-boot-starter-jdbc")
 	implementation("org.springframework.ai:spring-ai-starter-mcp-server")
+	implementation("org.springframework.ai:spring-ai-starter-mcp-server-webmvc")
 }
 
 kotlin {

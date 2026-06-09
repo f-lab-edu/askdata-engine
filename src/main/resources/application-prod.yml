@@ -1,0 +1,7 @@
+spring:
+  ai:
+    mcp:
+      server:
+        protocol: STATELESS    # ← prod = STATELESS
+server:
+  port: 8080
