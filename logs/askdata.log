@@ -1,0 +1,860 @@
+2026-06-18T02:44:42.272+09:00  INFO 67506 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 67506 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T02:44:42.274+09:00  INFO 67506 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T02:44:42.388+09:00  INFO 67506 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T02:44:42.388+09:00  INFO 67506 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T02:44:42.744+09:00  WARN 67506 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:44:42.794+09:00  WARN 67506 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:44:42.798+09:00  WARN 67506 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:44:42.799+09:00  WARN 67506 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:44:43.146+09:00  WARN 67506 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T02:44:43.159+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T02:44:43.160+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T02:44:43.160+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T02:44:43.160+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T02:44:43.160+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T02:44:43.160+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T02:44:43.248+09:00  INFO 67506 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T02:44:43.260+09:00  INFO 67506 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.188 seconds (process running for 1.55)
+2026-06-18T02:54:06.259+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 67934 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T02:54:06.260+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T02:54:06.356+09:00  INFO 67934 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T02:54:06.357+09:00  INFO 67934 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T02:54:06.670+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:54:06.715+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:54:06.718+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:54:06.720+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:54:07.092+09:00  WARN 67934 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T02:54:07.105+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T02:54:07.189+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T02:54:07.201+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.128 seconds (process running for 1.395)
+2026-06-18T02:54:07.202+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T02:54:08.898+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT COUNT(*) FROM goods;]
+2026-06-18T02:54:08.937+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 OK: PlainSelect
+2026-06-18T02:54:08.940+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T02:54:09.052+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@298f99a5
+2026-06-18T02:54:09.053+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T02:56:44.227+09:00  INFO 67934 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T02:56:44.263+09:00  INFO 67934 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T02:56:44.272+09:00  INFO 67934 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-18T02:56:44.338+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 67934 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T02:56:44.338+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T02:56:44.427+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:56:44.428+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:56:44.429+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:56:44.429+09:00  WARN 67934 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:56:44.481+09:00  WARN 67934 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T02:56:44.487+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T02:56:44.502+09:00  INFO 67934 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T02:56:44.509+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.188 seconds (process running for 158.706)
+2026-06-18T02:56:44.509+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T02:56:45.592+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT COUNT(*) FROM goods;]
+2026-06-18T02:56:45.604+09:00  INFO 67934 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T02:56:45.605+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-18T02:56:45.646+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1d3a5e2f
+2026-06-18T02:56:45.647+09:00  INFO 67934 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-18T02:56:49.689+09:00  INFO 67934 --- [askdata-engine] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-18T02:57:15.430+09:00  INFO 67934 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-18T02:57:15.433+09:00  INFO 67934 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-18T02:57:17.288+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68108 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T02:57:17.289+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T02:57:17.381+09:00  INFO 68108 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T02:57:17.382+09:00  INFO 68108 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T02:57:17.721+09:00  WARN 68108 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:57:17.769+09:00  WARN 68108 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:57:17.773+09:00  WARN 68108 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:57:17.774+09:00  WARN 68108 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:57:18.110+09:00  WARN 68108 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T02:57:18.124+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T02:57:18.124+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T02:57:18.124+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T02:57:18.124+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T02:57:18.125+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T02:57:18.125+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T02:57:18.214+09:00  INFO 68108 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T02:57:18.228+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.101 seconds (process running for 1.359)
+2026-06-18T02:57:18.229+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T02:57:19.658+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT COUNT(*) FROM goods;]
+2026-06-18T02:57:19.694+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T02:57:19.694+09:00  INFO 68108 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=false, groupBy=false
+2026-06-18T02:57:19.696+09:00  INFO 68108 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T02:57:19.803+09:00  INFO 68108 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e202c79
+2026-06-18T02:57:19.803+09:00  INFO 68108 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T02:59:13.599+09:00  INFO 68108 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T02:59:13.605+09:00  INFO 68108 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-18T02:59:15.226+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68212 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T02:59:15.227+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T02:59:15.313+09:00  INFO 68212 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T02:59:15.313+09:00  INFO 68212 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T02:59:15.619+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:59:15.667+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:59:15.671+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:59:15.672+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T02:59:15.991+09:00  WARN 68212 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T02:59:16.003+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T02:59:16.003+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T02:59:16.003+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T02:59:16.003+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T02:59:16.004+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T02:59:16.004+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T02:59:16.081+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T02:59:16.092+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.03 seconds (process running for 1.296)
+2026-06-18T02:59:16.093+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T02:59:20.844+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS goods_count
+FROM
+    categories c
+JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name;]
+2026-06-18T02:59:20.876+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T02:59:20.876+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T02:59:20.878+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T02:59:20.979+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7df1669
+2026-06-18T02:59:20.980+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T03:06:39.301+09:00  INFO 68212 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 15 class path changes (0 additions, 0 deletions, 15 modifications)
+2026-06-18T03:06:39.332+09:00  INFO 68212 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T03:06:39.338+09:00  INFO 68212 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-18T03:06:39.419+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68212 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:06:39.419+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:06:39.516+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:06:39.517+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:06:39.518+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:06:39.519+09:00  WARN 68212 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:06:39.562+09:00  WARN 68212 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:06:39.567+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:06:39.568+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:06:39.568+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:06:39.568+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:06:39.568+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:06:39.568+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:06:39.580+09:00  INFO 68212 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:06:39.586+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.185 seconds (process running for 444.799)
+2026-06-18T03:06:39.586+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:06:40.964+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:06:40.979+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:06:40.979+09:00  INFO 68212 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:06:40.979+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-18T03:06:41.017+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@682cf9cf
+2026-06-18T03:06:41.017+09:00  INFO 68212 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-18T03:06:46.749+09:00  INFO 68212 --- [askdata-engine] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-18T03:09:44.504+09:00  INFO 68212 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-18T03:09:44.510+09:00  INFO 68212 --- [askdata-engine] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-18T03:09:46.386+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:09:46.387+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:09:46.479+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T03:09:46.479+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T03:09:46.804+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:09:46.854+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:09:46.858+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:09:46.860+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:09:47.197+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:09:47.213+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:09:47.213+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:09:47.213+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:09:47.213+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:09:47.214+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:09:47.214+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:09:47.296+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:09:47.308+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.084 seconds (process running for 1.34)
+2026-06-18T03:09:47.309+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:09:49.492+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    category_name;]
+2026-06-18T03:09:49.527+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:09:49.527+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:09:49.527+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:09:49.529+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T03:09:49.623+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@61d30da3
+2026-06-18T03:09:49.624+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T03:14:37.936+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T03:14:37.957+09:00  INFO 68647 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T03:14:37.962+09:00  INFO 68647 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-18T03:14:38.021+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:14:38.021+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:14:38.105+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:38.107+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:38.107+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:38.108+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:38.153+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:14:38.158+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:14:38.171+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:14:38.177+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.173 seconds (process running for 292.214)
+2026-06-18T03:14:38.177+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:14:44.560+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories AS c
+JOIN
+    goods AS g
+ON
+    c.id = g.category_id
+GROUP BY
+    c.name;]
+2026-06-18T03:14:44.562+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:14:44.562+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:14:44.562+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:14:44.562+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-18T03:14:44.580+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68cb42c1
+2026-06-18T03:14:44.580+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-18T03:14:51.197+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-18T03:14:58.644+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T03:14:58.645+09:00  INFO 68647 --- [askdata-engine] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-18T03:14:58.648+09:00  INFO 68647 --- [askdata-engine] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-06-18T03:14:58.697+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:14:58.698+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:14:58.773+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:58.775+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:58.775+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:58.776+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:14:58.816+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:14:58.820+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:14:58.821+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:14:58.821+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:14:58.821+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:14:58.821+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:14:58.821+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:14:58.832+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:14:58.837+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.152 seconds (process running for 312.875)
+2026-06-18T03:14:58.837+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:15:00.608+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS goods_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name;]
+2026-06-18T03:15:00.610+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:00.610+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:00.610+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:00.611+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:00.611+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:00.611+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:00.611+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-06-18T03:15:00.626+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e42f730
+2026-06-18T03:15:00.626+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-06-18T03:15:06.273+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-18T03:15:09.277+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 15 class path changes (0 additions, 0 deletions, 15 modifications)
+2026-06-18T03:15:09.279+09:00  INFO 68647 --- [askdata-engine] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-06-18T03:15:09.282+09:00  INFO 68647 --- [askdata-engine] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-06-18T03:15:09.337+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:15:09.338+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:15:09.415+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:09.416+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:09.417+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:09.418+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:09.457+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:15:09.461+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:15:09.461+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:15:09.461+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:15:09.461+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:15:09.461+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:15:09.462+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:15:09.472+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:15:09.477+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.154 seconds (process running for 323.515)
+2026-06-18T03:15:09.477+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:15:10.856+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:15:10.860+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:10.861+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:10.861+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:10.863+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:10.863+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:10.864+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:10.864+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-06-18T03:15:10.891+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5a19cf6b
+2026-06-18T03:15:10.892+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-06-18T03:15:18.917+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 15 class path changes (0 additions, 0 deletions, 15 modifications)
+2026-06-18T03:15:18.918+09:00  INFO 68647 --- [askdata-engine] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-06-18T03:15:18.921+09:00  INFO 68647 --- [askdata-engine] [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-06-18T03:15:18.987+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:15:18.987+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:15:19.121+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:19.122+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:19.122+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:19.123+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:15:19.160+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:15:19.165+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:15:19.175+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:15:19.181+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.218 seconds (process running for 333.22)
+2026-06-18T03:15:19.181+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:15:23.080+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:15:23.086+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:23.087+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:23.087+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:23.089+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:15:23.089+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:15:23.089+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:15:23.090+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-18T03:15:23.113+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ddeecd8
+2026-06-18T03:15:23.114+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-18T03:15:29.680+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-18T03:40:57.202+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T03:40:57.208+09:00  INFO 68647 --- [askdata-engine] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-18T03:40:57.219+09:00  INFO 68647 --- [askdata-engine] [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-06-18T03:40:57.298+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:40:57.299+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:40:57.390+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:40:57.391+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:40:57.392+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:40:57.392+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:40:57.442+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:40:57.448+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:40:57.462+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:40:57.469+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.188 seconds (process running for 1871.539)
+2026-06-18T03:40:57.472+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:41:02.453+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:41:02.454+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:41:02.455+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:41:02.455+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:41:02.455+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡 → Claude로 다시 SQL 생성
+2026-06-18T03:41:04.020+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:41:04.020+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:41:04.020+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:41:04.020+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-06-18T03:41:04.033+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2f85f6b2
+2026-06-18T03:41:04.033+09:00  INFO 68647 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-06-18T03:41:11.917+09:00  INFO 68647 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T03:41:11.920+09:00  INFO 68647 --- [askdata-engine] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-06-18T03:41:11.925+09:00  INFO 68647 --- [askdata-engine] [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2026-06-18T03:41:12.005+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 68647 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:41:12.005+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:41:12.076+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:12.077+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:12.077+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:12.078+09:00  WARN 68647 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:12.118+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:41:12.123+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:41:12.137+09:00  INFO 68647 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:41:12.143+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.152 seconds (process running for 1886.213)
+2026-06-18T03:41:12.143+09:00  INFO 68647 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:41:28.356+09:00  WARN 68647 --- [askdata-engine] [restartedMain] o.s.a.r.a.SpringAiRetryAutoConfiguration : Retry error. Retry count: 1, Exception: Failed to generate content
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:78) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 37.72684489s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:41:28.361+09:00  INFO 68647 --- [askdata-engine] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-18T03:41:28.370+09:00 ERROR 68647 --- [askdata-engine] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:78) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 37.72684489s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:41:33.280+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 69986 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:41:33.281+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:41:33.372+09:00  INFO 69986 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T03:41:33.372+09:00  INFO 69986 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T03:41:33.761+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:33.813+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:33.817+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:33.819+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:34.163+09:00  WARN 69986 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:41:34.176+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:41:34.176+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:41:34.176+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:41:34.176+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:41:34.177+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:41:34.177+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:41:34.262+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:41:34.274+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.154 seconds (process running for 1.423)
+2026-06-18T03:41:34.275+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:41:36.915+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:41:36.945+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:41:36.946+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:41:36.946+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:41:36.946+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡 → Claude로 다시 SQL 생성
+2026-06-18T03:41:38.454+09:00  INFO 69986 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T03:41:38.574+09:00  INFO 69986 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a6059e1
+2026-06-18T03:41:38.574+09:00  INFO 69986 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T03:41:48.718+09:00  INFO 69986 --- [askdata-engine] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2026-06-18T03:41:48.750+09:00  INFO 69986 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T03:41:48.756+09:00  INFO 69986 --- [askdata-engine] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-18T03:41:48.823+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 69986 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:41:48.823+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:41:48.916+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:48.917+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:48.918+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:48.919+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:41:48.964+09:00  WARN 69986 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:41:48.969+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:41:48.969+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:41:48.970+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:41:48.970+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:41:48.970+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:41:48.970+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:41:48.983+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:41:48.989+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.182 seconds (process running for 16.139)
+2026-06-18T03:41:48.990+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:42:08.507+09:00  WARN 69986 --- [askdata-engine] [restartedMain] o.s.a.r.a.SpringAiRetryAutoConfiguration : Retry error. Retry count: 1, Exception: Failed to generate content
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:60) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 53.29144415s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:42:08.516+09:00  INFO 69986 --- [askdata-engine] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-18T03:42:08.538+09:00 ERROR 69986 --- [askdata-engine] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:60) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 53.29144415s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:57:56.690+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 69986 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:57:56.691+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:57:56.793+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:57:56.794+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:57:56.794+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:57:56.795+09:00  WARN 69986 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:57:56.841+09:00  WARN 69986 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:57:56.846+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:57:56.858+09:00  INFO 69986 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:57:56.864+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 0.214 seconds (process running for 984.033)
+2026-06-18T03:57:56.864+09:00  INFO 69986 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:58:17.411+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Starting AskdataEngineApplicationKt using Java 21.0.7 with PID 70845 (/Users/ilkwonyoon/Documents/F-lab/askdata-engine-main/build/classes/kotlin/main started by ilkwonyoon in /Users/ilkwonyoon/Documents/F-lab/askdata-engine-main)
+2026-06-18T03:58:17.412+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : The following 1 profile is active: "local"
+2026-06-18T03:58:17.506+09:00  INFO 70845 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-18T03:58:17.506+09:00  INFO 70845 --- [askdata-engine] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-18T03:58:17.826+09:00  WARN 70845 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:58:17.878+09:00  WARN 70845 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'serverAnnotatedBeanRegistry' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerAutoConfiguration$ServerMcpAnnotatedBeans] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:58:17.881+09:00  WARN 70845 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter' of type [org.springframework.ai.model.anthropic.autoconfigure.StringToToolChoiceConverter] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:58:17.883+09:00  WARN 70845 --- [askdata-engine] [restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'spring.ai.mcp.server.annotation-scanner-org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties' of type [org.springframework.ai.mcp.server.common.autoconfigure.annotations.McpServerAnnotationScannerProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [serverAnnotatedMethodBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2026-06-18T03:58:18.207+09:00  WARN 70845 --- [askdata-engine] [restartedMain] o.s.m.provider.tool.SyncMcpToolProvider  : No tool methods found in the provided tool objects: []
+2026-06-18T03:58:18.220+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable tools capabilities, notification: true
+2026-06-18T03:58:18.220+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Registered tools: 1
+2026-06-18T03:58:18.221+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources capabilities, notification: true
+2026-06-18T03:58:18.221+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable resources templates capabilities, notification: true
+2026-06-18T03:58:18.221+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable prompts capabilities, notification: true
+2026-06-18T03:58:18.221+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.a.m.s.c.a.McpServerAutoConfiguration : Enable completions capabilities
+2026-06-18T03:58:18.301+09:00  INFO 70845 --- [askdata-engine] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-18T03:58:18.312+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.a.AskdataEngineApplicationKt         : Started AskdataEngineApplicationKt in 1.065 seconds (process running for 1.311)
+2026-06-18T03:58:18.314+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 현재 통신 방식: STDIO && 로컬 STDIO 통신
+2026-06-18T03:58:20.952+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 생성 SQL: [SELECT
+    c.name AS category_name,
+    COUNT(g.id) AS product_count
+FROM
+    categories c
+LEFT JOIN
+    goods g ON c.id = g.category_id
+GROUP BY
+    c.name
+ORDER BY
+    product_count DESC;]
+2026-06-18T03:58:20.989+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 파싱 성공: PlainSelect
+2026-06-18T03:58:20.989+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 구조 파악 :  join=true, groupBy=true
+2026-06-18T03:58:20.989+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡도 판정: 복잡 (join=true, groupBy=true)
+2026-06-18T03:58:20.989+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 복잡 → Claude로 다시 SQL 생성
+2026-06-18T03:58:22.492+09:00  INFO 70845 --- [askdata-engine] [restartedMain] c.i.askdata_engine.service.AskService    : 최종 SQL: [SELECT c.id, c.name, COUNT(g.id) AS product_count FROM categories c LEFT JOIN goods g ON c.id = g.category_id GROUP BY c.id, c.name ORDER BY c.id;]
+2026-06-18T03:58:22.499+09:00  INFO 70845 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-18T03:58:22.625+09:00  INFO 70845 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@554ff77b
+2026-06-18T03:58:22.626+09:00  INFO 70845 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-18T03:58:46.963+09:00  WARN 70845 --- [askdata-engine] [restartedMain] o.s.a.r.a.SpringAiRetryAutoConfiguration : Retry error. Retry count: 1, Exception: Failed to generate content
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:78) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 23.873055414s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:58:46.973+09:00  INFO 70845 --- [askdata-engine] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-18T03:58:46.989+09:00 ERROR 70845 --- [askdata-engine] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+java.lang.RuntimeException: Failed to generate content
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:965) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$3(GoogleGenAiChatModel.java:441) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:357) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:230) ~[spring-retry-2.0.12.jar:na]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.lambda$internalCall$4(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.internalCall(GoogleGenAiChatModel.java:437) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.call(GoogleGenAiChatModel.java:424) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.ChatModelCallAdvisor.adviseCall(ChatModelCallAdvisor.java:56) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.lambda$nextCall$1(DefaultAroundAdvisorChain.java:115) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.advisor.DefaultAroundAdvisorChain.nextCall(DefaultAroundAdvisorChain.java:114) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.lambda$doGetObservableChatClientResponse$1(DefaultChatClient.java:539) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at io.micrometer.observation.Observation.observe(Observation.java:564) ~[micrometer-observation-1.15.11.jar:1.15.11]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.doGetObservableChatClientResponse(DefaultChatClient.java:537) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at org.springframework.ai.chat.client.DefaultChatClient$DefaultCallResponseSpec.content(DefaultChatClient.java:517) ~[spring-ai-client-chat-1.1.4.jar:1.1.4]
+	at com.ilkwon.askdata_engine.service.AskService.ask(AskService.kt:78) ~[main/:na]
+	at com.ilkwon.askdata_engine.AskdataEngineApplication.devRunner$lambda$0(AskdataEngineApplication.kt:22) ~[main/:na]
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:788) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:82) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:86) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:796) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:787) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:184) ~[na:na]
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596) ~[na:na]
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:772) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:325) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.ilkwon.askdata_engine.AskdataEngineApplicationKt.main(AskdataEngineApplication.kt:30) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) ~[spring-boot-devtools-3.5.14.jar:3.5.14]
+Caused by: com.google.genai.errors.ClientException: 429 . You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash
+Please retry in 23.873055414s.
+	at com.google.genai.errors.ApiException.throwFromResponse(ApiException.java:94) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.HttpApiResponse.getBody(HttpApiResponse.java:37) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.processResponseForPrivateGenerateContent(Models.java:4914) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.privateGenerateContent(Models.java:4968) ~[google-genai-1.37.0.jar:1.37.0]
+	at com.google.genai.Models.generateContent(Models.java:6296) ~[google-genai-1.37.0.jar:1.37.0]
+	at org.springframework.ai.google.genai.GoogleGenAiChatModel.getContentResponse(GoogleGenAiChatModel.java:962) ~[spring-ai-google-genai-1.1.4.jar:1.1.4]
+	... 40 common frames omitted
+
+2026-06-18T03:58:47.001+09:00  INFO 70845 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-18T03:58:47.005+09:00  INFO 70845 --- [askdata-engine] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
