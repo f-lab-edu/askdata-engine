@@ -1,6 +1,9 @@
 package com.ilkwon.askdata_engine.service
 
 import com.ilkwon.askdata_engine.mcp.McpServerStrategy
+import net.sf.jsqlparser.parser.CCJSqlParserUtil
+import net.sf.jsqlparser.statement.select.PlainSelect
+import net.sf.jsqlparser.statement.select.Select
 import org.springframework.ai.chat.client.ChatClient
 import org.springframework.ai.tool.annotation.Tool
 import org.springframework.beans.factory.annotation.Autowired
@@ -52,17 +55,54 @@ class AskService (
 
     @Tool(description = "의류 쇼핑몰 데이터를 자연어 질문으로 분석하고 결과를 자연어로 응답합니다. 매출, 상품, 주문, 고객 등 의류 쇼핑몰 데이터 분석 질문에 사용하세요")
     fun ask(question: String) : String {
-        logger.info("현재 통신 방식: {} - {}",
-            mcpServerStrategy.getTransportType(),
-            mcpServerStrategy.describe())
+        logger.info("현재 통신 방식: {} && {}", mcpServerStrategy.getTransportType(), mcpServerStrategy.describe())
 
-        val sql : String ? = anthropicChatClient.prompt().system(prompt).user(question).call().content()
+        val sql : String ? = geminiClient.prompt().system(prompt).user(question).call().content()
+        logger.info("생성 SQL: [{}]", sql)
 
-        val result : List<Map<String,Any>> = jdbcTemplate.queryForList(sql ?: "")
+        val isComplex = sqlParser(sql ?: "")
 
-        val answer : String? = anthropicChatClient.prompt().system(resultSql)
+        val finalSql = if (isComplex) {
+            logger.info("복잡 → Claude로 다시 SQL 생성")
+            anthropicChatClient.prompt().system(prompt).user(question).call().content()
+
+        } else {
+            logger.info("단순 → Gemini SQL 사용")
+            sql
+        }
+
+        logger.info("최종 SQL: [{}]", finalSql)
+        val result = jdbcTemplate.queryForList(finalSql ?: "")
+
+        val answer : String? = geminiClient.prompt().system(resultSql)
             .user("사용자 질문 : $question \n 응답 결과 : $result").call().content()
 
+        logger.info("최종 답변: {}", answer)
+
         return answer ?: "실패"
+    }
+
+    fun sqlParser(qry : String) : Boolean {
+        try {
+            val statement = CCJSqlParserUtil.parse(qry)
+            logger.info("파싱 성공: {}", statement::class.simpleName)
+
+            if(statement is PlainSelect){
+                val hasJoin    = !statement.joins.isNullOrEmpty()
+                val hasGroupBy = statement.groupBy != null
+                logger.info("구조 파악 :  join={}, groupBy={}", hasJoin, hasGroupBy)
+
+                val isComplex = hasJoin || hasGroupBy
+                logger.info("복잡도 판정: {} (join={}, groupBy={})", if (isComplex) "복잡" else "단순", hasJoin, hasGroupBy)
+
+
+                return isComplex
+            }
+
+        }catch (e : Exception){
+            logger.warn("파싱 실패: {} / SQL={}", e.message, qry)
+        }
+
+        return true
     }
 }

@@ -40,6 +40,7 @@ dependencies {
 	implementation("org.springframework.boot:spring-boot-starter-jdbc")
 	implementation("org.springframework.ai:spring-ai-starter-mcp-server")
 	implementation("org.springframework.ai:spring-ai-starter-mcp-server-webmvc")
+	implementation("com.github.jsqlparser:jsqlparser:4.9")
 }
 
 kotlin {
