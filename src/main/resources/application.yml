@@ -6,11 +6,6 @@ spring:
     active: local
   application:
     name: askdata-engine
-  datasource:
-    url: jdbc:mysql://localhost:3306/askdata?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
-    username: root
-    password: ${DB_PASSWORD}
-    driver-class-name: com.mysql.cj.jdbc.Driver
   sql:
     init:
       mode: never
@@ -20,6 +15,15 @@ spring:
     google:
       genai:
         api-key: ${GENAI_API_KEY:}
+        chat:
+          options:
+            model: gemini-2.5-flash
+        embedding:
+          api-key: ${GENAI_API_KEY:}
+          text:
+            options:
+              model: gemini-embedding-001
+              dimensions: 1536
     mcp:
       server:
         enabled: true
@@ -29,3 +33,15 @@ spring:
 logging:
   file:
     name: ./logs/askdata.log
+app:
+  datasource:
+    mysql:
+      jdbc-url: jdbc:mysql://localhost:3306/askdata?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
+      username: root
+      password: ${DB_PASSWORD}
+      driver-class-name: com.mysql.cj.jdbc.Driver
+    vector:
+      jdbc-url: jdbc:postgresql://localhost:5432/askdata_vector
+      username: postgres
+      password: ${VECTOR_DB_PASSWORD}
+      driver-class-name: org.postgresql.Driver

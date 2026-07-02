@@ -32,15 +32,20 @@ dependencies {
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
 	developmentOnly("org.springframework.boot:spring-boot-devtools")
 	runtimeOnly("com.mysql:mysql-connector-j")
+	runtimeOnly ("org.postgresql:postgresql")
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
 	testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 	implementation ("org.springframework.ai:spring-ai-starter-model-anthropic")
 	implementation ("org.springframework.ai:spring-ai-starter-model-google-genai")
+	implementation ("org.springframework.ai:spring-ai-starter-model-google-genai-embedding")
 	implementation("org.springframework.boot:spring-boot-starter-jdbc")
 	implementation("org.springframework.ai:spring-ai-starter-mcp-server")
 	implementation("org.springframework.ai:spring-ai-starter-mcp-server-webmvc")
 	implementation("com.github.jsqlparser:jsqlparser:4.9")
+	implementation("org.springframework.ai:spring-ai-starter-vector-store-pgvector")
+	implementation("org.springframework.ai:spring-ai-advisors-vector-store")
+	implementation("io.github.oshai:kotlin-logging-jvm:5.1.1")
 }
 
 kotlin {

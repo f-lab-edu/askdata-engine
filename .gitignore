@@ -49,3 +49,6 @@ application-local.yml
 application-*.local.yml
 application-prod.yaml
 application-*.prod.yaml
+
+### log 파일 ###
+logs/
